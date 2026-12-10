@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Guess The Number</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="vinit.js" defer></script>
+</head>
+<body>
+
+    <div class="container">
+        <h1>Guess The Number</h1>
+
+        <p class="description">
+            Guess a number between 1 and 100
+        </p>
+
+        <p class="attempts">You have 10 guesses!</p>
+
+        <form>
+            <label for="guess">Enter your guess:</label>
+
+            <input type="number" id="guess"
+            min="1" max="100" placeholder="Enter number">
+
+            <button type="submit" id="submit">Submit Guess</button>
+        </form>
+
+        <div class="result">
+            <p id="message"></p>
+            <p>Previous Guesses: <span id="previous"></span></p>
+            <p>Guesses Remaining: <span id="remaining">10</span></p>
+        </div>
+
+        <button id="newGame" class="new-game">
+            Start New Game
+        </button>
+    </div>
+
+</body>
+</html>
